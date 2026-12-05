@@ -6,8 +6,9 @@
 
 <div align="center">
 
-**Version:** 0.1.4
+**Version:** 0.1.5
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Requires Pi 1.8.0 or later](https://img.shields.io/badge/Pi-1.8.0%2B-2563eb)
 ![Gotify priority 6](https://img.shields.io/badge/Gotify-priority%206-2e7d32)
 
