@@ -1,6 +1,6 @@
 # 🔔 Pi Gotify
 
-**Version:** 0.1.1
+**Version:** 0.1.2
 
 > Get a **Gotify notification** when Pi has an update or needs an answer.
 
@@ -18,13 +18,13 @@ All notifications have **priority 6**. They are generic reminders and do not con
 
 ## 📦 Installation
 
-From this repository:
+Install directly from GitHub:
 
 ```sh
-pi install "$PWD"
+pi install git:github.com/fredjunior54/pi-gotify
 ```
 
-To load the extension for one run instead, use `pi -e ./extensions/gotify.ts`.
+To try it for one run without saving it to your settings, use `pi -e git:github.com/fredjunior54/pi-gotify`.
 
 ## ⚙️ Configuration
 
