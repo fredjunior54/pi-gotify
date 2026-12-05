@@ -2,9 +2,16 @@
   <img src="assets/pi-gotify-logo.png" alt="Pi Gotify logo" width="160">
 </p>
 
-# pi-gotify
+<h1 align="center">pi-gotify</h1>
 
-**Version:** 0.1.3
+<div align="center">
+
+**Version:** 0.1.4
+
+![Requires Pi 1.8.0 or later](https://img.shields.io/badge/Pi-1.8.0%2B-2563eb)
+![Gotify priority 6](https://img.shields.io/badge/Gotify-priority%206-2e7d32)
+
+</div>
 
 > Get a **Gotify notification** when Pi has an update or needs an answer.
 
