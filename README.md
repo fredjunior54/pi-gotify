@@ -1,6 +1,10 @@
-# 🔔 Pi Gotify
+<p align="center">
+  <img src="assets/pi-gotify-logo.png" alt="Pi Gotify logo" width="160">
+</p>
 
-**Version:** 0.1.2
+# pi-gotify
+
+**Version:** 0.1.3
 
 > Get a **Gotify notification** when Pi has an update or needs an answer.
 
